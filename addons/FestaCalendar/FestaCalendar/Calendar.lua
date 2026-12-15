@@ -90,7 +90,11 @@ local function Scan()
 	if CalendarFrame and CalendarFrame:IsShown() then return false end
 	local now = Cal.Now()
 	local today = date("*t", now)
-	if C_Calendar.SetAbsMonth then pcall(C_Calendar.SetAbsMonth, today.month, today.year) end
+	-- 달력이 다른 달을 가리키고 있을 때만 이번 달로 맞춘다 (맞출 때마다 달력 신호가 다시 오므로)
+	local okCur, cur = pcall(C_Calendar.GetMonthInfo, 0)
+	if C_Calendar.SetAbsMonth and okCur and type(cur) == "table" and (cur.month ~= today.month or cur.year ~= today.year) then
+		pcall(C_Calendar.SetAbsMonth, today.month, today.year)
+	end
 
 	local found = {}
 	for offset = 0, MONTHS_AHEAD - 1 do
@@ -161,7 +165,7 @@ end
 -- 달력 읽기 흐름: 달력을 열어 달라고 하고, 목록이 채워졌다는 신호를 기다린다
 ---------------------------------------------------------------------------
 local reader = CreateFrame("Frame")
-local waiting, lastScan = false, 0
+local waiting, lastScan = false, -10
 
 local function Finish()
 	waiting = false
@@ -169,10 +173,12 @@ local function Finish()
 end
 
 local function TryScan()
-	-- 훑는 동안 달을 맞추면 같은 신호가 다시 오므로, 방금 훑었으면 건너뛴다
+	-- 방금 읽는 데 성공했으면 건너뛴다 (같은 신호가 여러 번 온다). 못 읽었을 때는 다음 신호에서 다시 본다.
 	if GetTime() - lastScan < 2 then return end
-	lastScan = GetTime()
-	if Scan() then Finish() end
+	if Scan() then
+		lastScan = GetTime()
+		Finish()
+	end
 end
 
 function Cal.Read()
