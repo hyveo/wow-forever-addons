@@ -9,12 +9,14 @@ Each version lists English first, then Korean. 버전마다 영어를 먼저, �
 - Festa Calendar is now in the addon list: open its settings, and switch its D-day line and winter decorations on or off
 - Type `/hv fs` to open Festa Calendar
 - The shared error log now also covers Festa Calendar
+- Pick Festa Calendar in the list to see the next festival and its D-day right in the Addon Center window
 
 **한국어**
 
 - 애드온 목록에 페스타 캘린더가 생겼어요: 설정 열기, D-day 한 줄과 겨울 소품 켜고 끄기
 - `/hv fs`로 페스타 캘린더를 열 수 있어요
 - 오류 기록이 페스타 캘린더의 오류도 함께 모아요
+- 목록에서 페스타 캘린더를 고르면 다음 축제와 D-day를 애드온 센터 창에서 바로 볼 수 있어요
 
 ## 1.1.0 — 2026-11-25
 

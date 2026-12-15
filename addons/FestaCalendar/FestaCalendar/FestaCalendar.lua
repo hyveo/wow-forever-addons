@@ -39,6 +39,7 @@ FestaCalendar = {
 	SetLineShown  = function(v) if ns.db then ns.db.shown = v and true or false; ns.Refresh() end end,
 	ArePropsOn    = function() return ns.db and ns.db.props and true or false end,
 	SetProps      = function(v) if ns.db then ns.db.props = v and true or false; ns.Refresh() end end,
+	GetSummary    = function(n) if ns.db then return ns.Summary(n) end end,
 }
 
 local ev = CreateFrame("Frame")

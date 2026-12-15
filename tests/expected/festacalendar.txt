@@ -10,6 +10,8 @@ source calendar events 2 theme winter cached 2
 alert: 12/15 07:00 겨울맞이 축제 오늘 시작! || 크리스마스 D-10 · 새해 D-17 | winter theme true
 alert again? 0
 12/20 겨울맞이 축제 진행 중 · 끝까지 13일 || 크리스마스 D-5 · 새해 D-12
+summary 12/20: |cffffd100겨울맞이 축제 진행 중 · 끝까지 13일|r / |cffb3e6b3크리스마스 D-5 · 새해 D-12|r / |cff99ccff다가오는 축제|r / 달의 축제  |cffaaaaaa01/20 · D-31|r
+summary 12/09: |cffffd100겨울맞이 축제 D-6|r / |cff99ccff다가오는 축제|r / 달의 축제  |cffaaaaaa01/20 · D-42|r
 12/25 겨울맞이 축제 진행 중 · 끝까지 8일 || 메리 크리스마스! · 새해 D-7
 12/28 겨울맞이 축제 진행 중 · 끝까지 5일 || 새해 D-4
 01/01 00:01 겨울맞이 축제 진행 중 · 끝까지 1일 || 새해 복 많이 받으세요! | firedYear 2027
