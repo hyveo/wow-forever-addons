@@ -55,6 +55,7 @@ Festa Calendar reads the in-game calendar of WoW Forever, shows a one-line count
 | `/fs reset` (`초기화`) | 한 줄 위치를 처음으로 |
 | `/fs minimap` (`미니맵`) | 미니맵 버튼 보이기/숨기기 |
 | `/fs errors` (`오류`) | 오류 기록 창 열기 |
+| `/fs info` (`정보`) | 축제 날짜를 어디서 가져왔는지 채팅창에 보여 주기 |
 | `/fs test` | 새해 불꽃 미리 보기 (겨울맞이 축제 기간에만) |
 
 미니맵 버튼: 왼쪽 클릭 설정, 오른쪽 클릭 한 줄 잠금, 드래그로 버튼 이동.
@@ -80,7 +81,7 @@ Festa Calendar reads the in-game calendar of WoW Forever, shows a one-line count
 [GitHub 이슈](https://github.com/hyveo/wow-forever-addons/issues)에 아래 내용을 함께 남겨주세요.
 
 - **오류가 나면**: 게임에서 `/fs errors`를 입력하면 오류 기록 창이 열려요. `Ctrl+A`, `Ctrl+C`로 복사해서 이슈에 붙여 넣어 주세요. 캐릭터·서버·계정 이름은 들어가지 않아요.
-- **날짜가 안 맞으면**: 채팅창에 `/dump C_Calendar.GetNumDayEvents(0, 15)` 를 입력한 결과와, 게임 달력에 보이는 축제 날짜를 알려 주세요.
+- **날짜가 안 맞으면**: 채팅창에 `/fs info`를 입력하면 나오는 내용과, 게임 달력에 보이는 축제 날짜를 알려 주세요.
 
 ## In English
 
