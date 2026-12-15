@@ -114,6 +114,7 @@ CurseForge에는 따로 올리지 않아도 됩니다.
 | 센터바 | `CenterBar-v1.3.6` | 1814948 |
 | 레벨페이스 | `LevelPace-v1.0.2` | 1814884 |
 | hyveo 애드온 센터 | `HyveoCenter-v0.2.0` | 1814965 |
+| 페스타 캘린더 | `FestaCalendar-v1.0.0` | (CurseForge 등록 후 `release.yml`에 입력) |
 
 형식이 틀리면 자동화가 시작되지 않아요. 오류도 안 뜨고 아무 일도 안 일어나요.
 

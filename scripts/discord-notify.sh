@@ -6,7 +6,7 @@
 #   promoted  베타였던 버전이 정식으로 바뀜
 # 정식(release, promoted)이면 그 버전에 연결된 열린 이슈를 댓글을 남기고 닫는다.
 # 웹훅 주소는 저장소 Secrets에서 환경 변수로 받는다 (코드에 적지 않는다):
-#   DISCORD_WEBHOOK_CENTERBAR, DISCORD_WEBHOOK_LEVELPACE, DISCORD_WEBHOOK_HYVEOCENTER
+#   DISCORD_WEBHOOK_CENTERBAR, DISCORD_WEBHOOK_LEVELPACE, DISCORD_WEBHOOK_HYVEOCENTER, DISCORD_WEBHOOK_FESTACALENDAR
 # DRY_RUN=1 이면 보내지 않고 보낼 내용만 출력한다.
 set -euo pipefail
 A="${1:?애드온 이름}"; V="${2:?버전}"; KIND="${3:?beta|release|promoted}"
@@ -17,6 +17,7 @@ case "$A" in
   CenterBar)   HOOK="${DISCORD_WEBHOOK_CENTERBAR:-}";   NAME="센터바 (CenterBar)";            SLUG="centerbar" ;;
   LevelPace)   HOOK="${DISCORD_WEBHOOK_LEVELPACE:-}";   NAME="레벨페이스 (LevelPace)";        SLUG="levelpace" ;;
   HyveoCenter) HOOK="${DISCORD_WEBHOOK_HYVEOCENTER:-}"; NAME="hyveo 애드온 센터 (HyveoCenter)"; SLUG="hyveo-addon-center-hyveo" ;;
+  FestaCalendar) HOOK="${DISCORD_WEBHOOK_FESTACALENDAR:-}"; NAME="페스타 캘린더 (Festa Calendar)"; SLUG="festa-calendar" ;; # 슬러그는 CurseForge 등록 후 확인
   *) echo "알림을 보낼 곳을 모르는 애드온: $A"; exit 0 ;;
 esac
 TAG="$A-v$V"

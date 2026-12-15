@@ -2,6 +2,16 @@
 
 Each version lists English first, then Korean. 버전마다 영어를 먼저, 한국어를 그다음에 적습니다.
 
+## 1.2.1 — 테스트 중
+
+**English**
+
+- The shared error log now also covers Festa Calendar
+
+**한국어**
+
+- 오류 기록이 페스타 캘린더의 오류도 함께 모아요
+
 ## 1.2.0 — 2026-11-25
 
 **English**

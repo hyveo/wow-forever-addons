@@ -55,7 +55,7 @@ jobs:
           BEFORE: ${{ github.event.before }}
           AFTER: ${{ github.sha }}
         run: |
-          ALL='["CenterBar","LevelPace","HyveoCenter"]'
+          ALL='["CenterBar","LevelPace","HyveoCenter","FestaCalendar"]'
           if [ "$EVENT" = "pull_request" ]; then
             FILES=$(git diff --name-only "$PR_BASE...$PR_HEAD" || echo __ALL__)
           elif [ "$EVENT" = "push" ] && [ -n "$BEFORE" ] && ! echo "$BEFORE" | grep -qE '^0+$'; then

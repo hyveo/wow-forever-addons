@@ -1,0 +1,34 @@
+defaults: true true little auto
+source builtin | 12/09 겨울맞이 축제 D-6 || 
+after failed read source builtin opened 1
+source calendar events 2 theme winter cached 2
+12/09 겨울맞이 축제 D-6 ||  | winter theme false
+12/14 겨울맞이 축제 D-1 || 
+12/15 05:00 겨울맞이 축제 오늘 시작! ||  | alerts 6
+|cffffd100[Festa Calendar]|r |cffffffff겨울맞이 축제|r — 오늘 시작됐어요! 01/02까지 · /fs 로 설정
+12/15 07:00 겨울맞이 축제 오늘 시작! || 크리스마스 D-10 · 새해 D-17 | winter theme true
+alert: 12/15 07:00 겨울맞이 축제 오늘 시작! || 크리스마스 D-10 · 새해 D-17 | winter theme true
+alert again? 0
+12/20 겨울맞이 축제 진행 중 · 끝까지 13일 || 크리스마스 D-5 · 새해 D-12
+12/25 겨울맞이 축제 진행 중 · 끝까지 8일 || 메리 크리스마스! · 새해 D-7
+12/28 겨울맞이 축제 진행 중 · 끝까지 5일 || 새해 D-4
+01/01 00:01 겨울맞이 축제 진행 중 · 끝까지 1일 || 새해 복 많이 받으세요! | firedYear 2027
+01/02 05:00 겨울맞이 축제 진행 중 · 오늘까지 || 
+01/02 07:00 달의 축제 D-18 ||  | winter theme false
+01/19 달의 축제 D-1 || 
+02/01 (지난 축제뿐) 다음 축제 정보를 불러오는 중… || 
+props on: true line shown: true
+props off: false
+line hidden: false
+en: 겨울맞이 축제 · 13 days left || Christmas in 5 · New Year in 12
+center de: 겨울맞이 축제 · noch 13 Tage || Weihnachten in 5 · Neujahr in 12
+|cffffd100[Festa Calendar]|r 한 줄 잠금을 풀었어요. 끌어서 옮기세요.
+lock -> false |cffffd100[Festa Calendar]|r 한 줄 잠금을 풀었어요. 끌어서 옮기세요.
+|cffffd100[Festa Calendar]|r 한 줄을 잠갔어요.
+|cffffd100[Festa Calendar]|r 미니맵 버튼을 숨겼어요. /fs minimap 으로 다시 보여요.
+minimap -> true
+|cffffd100[Festa Calendar]|r 미니맵 버튼을 보여요.
+muted prints: 0
+|cffffd100[Festa Calendar]|r /fs — 설정  |  /fs lock — 잠금  |  /fs reset — 위치 초기화  |  /fs minimap — 미니맵 버튼  |  /fs errors — 오류 기록
+|cffffd100[Festa Calendar]|r /fs — 설정  |  /fs lock — 잠금  |  /fs reset — 위치 초기화  |  /fs minimap — 미니맵 버튼  |  /fs errors — 오류 기록
+cache kept: 2

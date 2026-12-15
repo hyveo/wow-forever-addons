@@ -95,6 +95,7 @@ jobs:
             LevelPace)   PID=1814884 ;;
             CenterBar)   PID=1814948 ;;
             HyveoCenter) PID=1814965 ;;
+            # FestaCalendar: CurseForge에 프로젝트를 등록한 뒤 받은 번호를 여기에 적는다 (예: FestaCalendar) PID=1234567 ;;)
             *) echo "CurseForge 프로젝트 번호를 모르는 애드온: $A"; exit 0 ;;
           esac
           if [ -z "$CF_API_KEY" ]; then echo "CF_API_KEY가 없어 건너뜀"; exit 0; fi
@@ -125,4 +126,5 @@ jobs:
           DISCORD_WEBHOOK_CENTERBAR: ${{ secrets.DISCORD_WEBHOOK_CENTERBAR }}
           DISCORD_WEBHOOK_LEVELPACE: ${{ secrets.DISCORD_WEBHOOK_LEVELPACE }}
           DISCORD_WEBHOOK_HYVEOCENTER: ${{ secrets.DISCORD_WEBHOOK_HYVEOCENTER }}
+          DISCORD_WEBHOOK_FESTACALENDAR: ${{ secrets.DISCORD_WEBHOOK_FESTACALENDAR }}
         run: scripts/discord-notify.sh '${{ steps.meta.outputs.addon }}' '${{ steps.meta.outputs.version }}' '${{ steps.kind.outputs.type }}'
