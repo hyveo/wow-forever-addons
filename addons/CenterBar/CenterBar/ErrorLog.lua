@@ -1,19 +1,19 @@
 -- hyveo 애드온 오류 기록 — @hyveo
--- 센터바·레벨페이스·hyveo 애드온 센터에서 난 Lua 오류와 "기능 차단" 알림을 조용히 적어 두고,
+-- 센터바·레벨페이스·hyveo 애드온 센터·페스타 캘린더에서 난 Lua 오류와 "기능 차단" 알림을 조용히 적어 두고,
 -- 창에서 복사해 GitHub 이슈나 CurseForge 댓글에 올릴 수 있게 한다. 게임 플레이에는 끼어들지 않는다.
 --
--- 이 파일은 세 애드온에 똑같이 들어 있다 (고칠 때는 세 곳을 같이 고친다).
+-- 이 파일은 네 애드온에 똑같이 들어 있다 (고칠 때는 네 곳을 같이 고친다).
 -- 먼저 읽힌 애드온이 기록을 맡고, 나중에 읽힌 애드온은 같은 기록을 함께 쓴다.
 -- 기록에는 캐릭터·서버·계정 이름을 넣지 않는다.
 
 local ADDON_NAME, ns = ...
 
-local VERSION = 1
+local VERSION = 2
 local MAX_ENTRIES = 30
-local WATCH = { "CenterBar", "LevelPace", "HyveoCenter" }
+local WATCH = { "CenterBar", "LevelPace", "HyveoCenter", "FestaCalendar" }
 -- 애드온마다 기록을 저장해 둘 곳 (로그아웃·리로드 때 파일로 남는다)
-local SAVED = { CenterBar = "CenterBarGlobalDB", LevelPace = "LevelPaceDB", HyveoCenter = "HyveoCenterDB" }
-local COMMAND = { CenterBar = "/cb errors", LevelPace = "/lp errors", HyveoCenter = "/hv errors" }
+local SAVED = { CenterBar = "CenterBarGlobalDB", LevelPace = "LevelPaceDB", HyveoCenter = "HyveoCenterDB", FestaCalendar = "FestaCalendarDB" }
+local COMMAND = { CenterBar = "/cb errors", LevelPace = "/lp errors", HyveoCenter = "/hv errors", FestaCalendar = "/fs errors" }
 
 local isSecret = issecretvalue or function() return false end
 
@@ -124,7 +124,7 @@ local TEXT = {
 TEXT.esMX = TEXT.esES
 
 ---------------------------------------------------------------------------
--- 공용 기록 (세 애드온이 함께 쓰는 전역 표)
+-- 공용 기록 (hyveo 애드온들이 함께 쓰는 전역 표)
 ---------------------------------------------------------------------------
 local log = _G.HyveoErrorLog
 local fresh = not log

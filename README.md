@@ -22,23 +22,24 @@ I'm sharing them in case they help you too. ✨
 | [LevelPace (레벨페이스)](addons/LevelPace) | Leveling helper: XP per hour and time to next level | [CurseForge](https://www.curseforge.com/wow/addons/levelpace) · [zip](../../releases) |
 | [CenterBar (센터바)](addons/CenterBar) | Up to 18 action buttons around your character | [CurseForge](https://www.curseforge.com/wow/addons/centerbar) · [zip](../../releases) |
 | [HyveoCenter (hyveo 애드온 센터)](addons/HyveoCenter) | Manage the addons above in one in-game window | [CurseForge](https://www.curseforge.com/wow/addons/hyveo-addon-center-hyveo) · [zip](../../releases) |
+| [Festa Calendar (페스타 캘린더)](addons/FestaCalendar) | Festival countdown from the in-game calendar, with light seasonal decorations | CurseForge (coming soon) · [zip](../../releases) |
 
 All three are **available on CurseForge.** Screenshots and details are also at [hyveo.github.io/addons](https://hyveo.github.io/addons/).
 
 ## Supported languages
 
-| Language | Game client | CenterBar | LevelPace | HyveoCenter |
-|---|---|:-:|:-:|:-:|
-| English | enUS / enGB | ✅ | ✅ | ✅ |
-| 한국어 (Korean) | koKR | ✅ | ✅ | ✅ |
-| Deutsch (German) | deDE | ✅ | ✅ | ✅ |
-| Español — América Latina | esMX | ✅ | ✅ | ✅ |
-| Español — España | esES | ✅ | ✅ | ✅ |
-| Français (French) | frFR | ✅ | ✅ | ✅ |
-| Português (Portuguese) | ptBR | ✅ | ✅ | ✅ |
-| Русский (Russian) | ruRU | ✅ | ✅ | ✅ |
-| 简体中文 (Simplified Chinese) | zhCN | ✅ | ✅ | ✅ |
-| 繁體中文 (Traditional Chinese) | zhTW | ✅ | ✅ | ✅ |
+| Language | Game client | CenterBar | LevelPace | HyveoCenter | Festa Calendar |
+|---|---|:-:|:-:|:-:|:-:|
+| English | enUS / enGB | ✅ | ✅ | ✅ | ✅ |
+| 한국어 (Korean) | koKR | ✅ | ✅ | ✅ | ✅ |
+| Deutsch (German) | deDE | ✅ | ✅ | ✅ | ✅ |
+| Español — América Latina | esMX | ✅ | ✅ | ✅ | ✅ |
+| Español — España | esES | ✅ | ✅ | ✅ | ✅ |
+| Français (French) | frFR | ✅ | ✅ | ✅ | ✅ |
+| Português (Portuguese) | ptBR | ✅ | ✅ | ✅ | ✅ |
+| Русский (Russian) | ruRU | ✅ | ✅ | ✅ | ✅ |
+| 简体中文 (Simplified Chinese) | zhCN | ✅ | ✅ | ✅ | ✅ |
+| 繁體中文 (Traditional Chinese) | zhTW | ✅ | ✅ | ✅ | ✅ |
 
 - By default the addons follow your game language. Pick a language in hyveo Addon Center (`/hv`) and CenterBar and LevelPace use it too. CenterBar can also have its own language in its options window.
 - Text without a translation is shown in English.
@@ -148,23 +149,24 @@ World of Warcraft: Forever(와우 포에버)에서 쓰는 애드온 모음입니
 | [레벨페이스 (LevelPace)](addons/LevelPace) | 시간당 경험치와 레벨업까지 남은 시간을 보여주는 레벨링 도우미 | [CurseForge](https://www.curseforge.com/wow/addons/levelpace) · [zip](../../releases) |
 | [센터바 (CenterBar)](addons/CenterBar) | 캐릭터 양옆에 액션 버튼을 최대 18개 배치 | [CurseForge](https://www.curseforge.com/wow/addons/centerbar) · [zip](../../releases) |
 | [hyveo 애드온 센터 (HyveoCenter)](addons/HyveoCenter) | 위 애드온들을 게임 안에서 한 창으로 켜고 끄고 설정 | [CurseForge](https://www.curseforge.com/wow/addons/hyveo-addon-center-hyveo) · [zip](../../releases) |
+| [페스타 캘린더 (Festa Calendar)](addons/FestaCalendar) | 게임 달력의 축제까지 D-day를 알려 주고, 축제 기간에는 화면을 살짝 꾸며요 | CurseForge (준비 중) · [zip](../../releases) |
 
 세 애드온 모두 **CurseForge에서 받을 수 있어요.** 애드온 소개와 예시 화면은 [hyveo.github.io/addons](https://hyveo.github.io/addons/)에도 있습니다.
 
 ## 지원 언어
 
-| 언어 | 게임 클라이언트 | 센터바 | 레벨페이스 | 애드온 센터 |
-|---|---|:-:|:-:|:-:|
-| English (영어) | enUS / enGB | ✅ | ✅ | ✅ |
-| 한국어 | koKR | ✅ | ✅ | ✅ |
-| Deutsch (독일어) | deDE | ✅ | ✅ | ✅ |
-| Español — América Latina (스페인어, 중남미) | esMX | ✅ | ✅ | ✅ |
-| Español — España (스페인어, 스페인) | esES | ✅ | ✅ | ✅ |
-| Français (프랑스어) | frFR | ✅ | ✅ | ✅ |
-| Português (포르투갈어) | ptBR | ✅ | ✅ | ✅ |
-| Русский (러시아어) | ruRU | ✅ | ✅ | ✅ |
-| 简体中文 (중국어 간체) | zhCN | ✅ | ✅ | ✅ |
-| 繁體中文 (중국어 번체) | zhTW | ✅ | ✅ | ✅ |
+| 언어 | 게임 클라이언트 | 센터바 | 레벨페이스 | 애드온 센터 | 페스타 캘린더 |
+|---|---|:-:|:-:|:-:|:-:|
+| English (영어) | enUS / enGB | ✅ | ✅ | ✅ | ✅ |
+| 한국어 | koKR | ✅ | ✅ | ✅ | ✅ |
+| Deutsch (독일어) | deDE | ✅ | ✅ | ✅ | ✅ |
+| Español — América Latina (스페인어, 중남미) | esMX | ✅ | ✅ | ✅ | ✅ |
+| Español — España (스페인어, 스페인) | esES | ✅ | ✅ | ✅ | ✅ |
+| Français (프랑스어) | frFR | ✅ | ✅ | ✅ | ✅ |
+| Português (포르투갈어) | ptBR | ✅ | ✅ | ✅ | ✅ |
+| Русский (러시아어) | ruRU | ✅ | ✅ | ✅ | ✅ |
+| 简体中文 (중국어 간체) | zhCN | ✅ | ✅ | ✅ | ✅ |
+| 繁體中文 (중국어 번체) | zhTW | ✅ | ✅ | ✅ | ✅ |
 
 - 기본은 게임 언어를 따라가요. hyveo 애드온 센터(`/hv`)에서 언어를 고르면 센터바·레벨페이스도 같은 언어를 써요. 센터바는 설정 창에서 따로 고를 수도 있어요.
 - 번역이 없는 문구는 영어로 보여요.

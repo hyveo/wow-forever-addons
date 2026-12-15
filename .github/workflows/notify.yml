@@ -59,4 +59,5 @@ jobs:
           DISCORD_WEBHOOK_CENTERBAR: ${{ secrets.DISCORD_WEBHOOK_CENTERBAR }}
           DISCORD_WEBHOOK_LEVELPACE: ${{ secrets.DISCORD_WEBHOOK_LEVELPACE }}
           DISCORD_WEBHOOK_HYVEOCENTER: ${{ secrets.DISCORD_WEBHOOK_HYVEOCENTER }}
+          DISCORD_WEBHOOK_FESTACALENDAR: ${{ secrets.DISCORD_WEBHOOK_FESTACALENDAR }}
         run: scripts/discord-notify.sh '${{ steps.what.outputs.addon }}' '${{ steps.what.outputs.version }}' '${{ steps.what.outputs.kind }}'

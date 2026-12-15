@@ -3,7 +3,7 @@ merged 1 shared tables true lang kept koKR
 count 4 default handler still called 4
 == hyveo addon error report ==
 Game: 1.60.1 (build 12345, interface 16002), locale koKR
-Addons: CenterBar 1.7.0, LevelPace (not loaded), HyveoCenter 1.1.0
+Addons: CenterBar 1.7.0, LevelPace (not loaded), HyveoCenter 1.1.0, FestaCalendar ?
 Written: 2026-11-25 01:30
 Entries: 4
 

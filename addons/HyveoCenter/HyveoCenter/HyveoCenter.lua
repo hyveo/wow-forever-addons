@@ -111,6 +111,31 @@ local ADDONS = {
 			},
 		},
 	},
+	{
+		folder = "FestaCalendar",
+		keys   = { "fs", "festa", "festacalendar", "페스타", "페스타캘린더" },
+		extra  = {},
+		name   = L.FC_NAME,
+		desc   = L.FC_DESC,
+		cmd    = "/fs",
+		icon   = "Interface\\AddOns\\FestaCalendar\\icon",
+		open   = function()
+			if FestaCalendar and FestaCalendar.ToggleOptions then FestaCalendar.ToggleOptions()
+			elseif SlashCmdList.FESTACALENDAR then SlashCmdList.FESTACALENDAR("") end
+		end,
+		options = {
+			{
+				label = L.FC_LINE,
+				get = function() return FestaCalendar and FestaCalendar.IsLineShown() end,
+				set = function(v) if FestaCalendar then FestaCalendar.SetLineShown(v) end end,
+			},
+			{
+				label = L.FC_PROPS,
+				get = function() return FestaCalendar and FestaCalendar.ArePropsOn() end,
+				set = function(v) if FestaCalendar then FestaCalendar.SetProps(v) end end,
+			},
+		},
+	},
 }
 
 local function Status(a)
@@ -420,6 +445,7 @@ local function ApplyTexts()
 	local texts = {
 		{ ADDONS[1], "LP_NAME", "LP_DESC", "LP_BAR", "LP_LOCK" },
 		{ ADDONS[2], "CB_NAME", "CB_DESC", "CB_COMBAT", "CB_MOUSE" },
+		{ ADDONS[3], "FC_NAME", "FC_DESC", "FC_LINE", "FC_PROPS" },
 	}
 	for _, t in ipairs(texts) do
 		local a = t[1]

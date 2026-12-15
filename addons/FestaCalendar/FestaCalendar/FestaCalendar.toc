@@ -1,0 +1,28 @@
+## Interface: 16002, 16001
+## Title: Festa Calendar
+## Title-koKR: 페스타 캘린더 (Festa Calendar)
+## Notes: Festival countdown from the in-game calendar, with light seasonal decorations
+## Notes-koKR: 게임 달력의 축제까지 D-day를 알려 주고, 축제 기간에는 화면을 살짝 꾸며요
+## Notes-deDE: Countdown zu Festen aus dem Spielkalender, mit dezenter saisonaler Dekoration
+## Notes-esES: Cuenta atrás para los festivales del calendario del juego, con decoración de temporada
+## Notes-esMX: Cuenta regresiva para los festivales del calendario del juego, con decoración de temporada
+## Notes-frFR: Compte à rebours des fêtes du calendrier du jeu, avec de légères décorations de saison
+## Notes-ptBR: Contagem regressiva para os festivais do calendário do jogo, com decoração sazonal leve
+## Notes-ruRU: Обратный отсчёт до праздников из игрового календаря и лёгкие сезонные украшения
+## Notes-zhCN: 根据游戏日历显示节日倒计时，节日期间为界面加一点装饰
+## Notes-zhTW: 依遊戲行事曆顯示節慶倒數，節慶期間為介面加一點裝飾
+## SavedVariables: FestaCalendarDB
+## IconTexture: Interface\AddOns\FestaCalendar\icon
+## Author: hyveo
+## Version: @project-version@
+## X-Category: Miscellaneous
+## X-Website: https://github.com/hyveo/wow-forever-addons
+## X-Issues: https://github.com/hyveo/wow-forever-addons/issues
+
+Locales.lua
+ErrorLog.lua
+Calendar.lua
+Display.lua
+Themes\WinterVeil.lua
+Options.lua
+FestaCalendar.lua
