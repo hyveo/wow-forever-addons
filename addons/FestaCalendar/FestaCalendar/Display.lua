@@ -118,6 +118,33 @@ local function Compose(now)
 end
 ns.Compose = Compose
 
+-- 다른 창(hyveo 애드온 센터)에서 보여 줄 축제 요약. 색 코드가 들어간 글줄 목록을 돌려준다.
+function ns.Summary(maxUpcoming)
+	local now = Cal.Now()
+	local text, sub = Compose(now)
+	local out = { "|cffffd100" .. text .. "|r" }
+	if sub then out[#out + 1] = "|cffb3e6b3" .. sub .. "|r" end
+	local active, upcoming = Cal.Split(now)
+	for i = 2, #active do
+		local e = active[i]
+		local left = Cal.DaysUntil(now, e.finish)
+		out[#out + 1] = Cal.Name(e) .. "  |cffaaaaaa~" .. date("%m/%d", e.finish) .. " · "
+			.. ((left <= 0) and L.TIP_TODAY or L.TIP_LEFT:format(left)) .. "|r"
+	end
+	local from = (#active == 0) and 2 or 1   -- 진행 중인 축제가 없으면 첫 줄이 이미 다음 축제다
+	local shown = 0
+	for i = from, #upcoming do
+		if shown >= (maxUpcoming or 3) then break end
+		local e = upcoming[i]
+		local days = Cal.DaysUntil(now, e.start)
+		if shown == 0 then out[#out + 1] = "|cff99ccff" .. L.TIP_UPCOMING .. "|r" end
+		out[#out + 1] = Cal.Name(e) .. "  |cffaaaaaa" .. date("%m/%d", e.start) .. " · "
+			.. ((days <= 0) and L.TIP_TODAY or L.TIP_DDAY:format(days)) .. "|r"
+		shown = shown + 1
+	end
+	return out
+end
+
 ---------------------------------------------------------------------------
 -- 축제 시작 알림: 시작한 날 처음 접속했을 때 한 번 (계정 기준)
 ---------------------------------------------------------------------------

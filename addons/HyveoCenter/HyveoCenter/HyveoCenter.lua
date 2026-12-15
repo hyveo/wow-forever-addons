@@ -135,6 +135,10 @@ local ADDONS = {
 				set = function(v) if FestaCalendar then FestaCalendar.SetProps(v) end end,
 			},
 		},
+		-- 설정 아래에 보여 줄 글줄 (다음 축제와 남은 날)
+		info = function()
+			if FestaCalendar and FestaCalendar.GetSummary then return FestaCalendar.GetSummary(3) end
+		end,
 	},
 }
 
@@ -422,6 +426,13 @@ for i = 1, 4 do
 	checks[i] = c
 end
 
+-- 애드온이 알려 주는 정보 (예: 페스타 캘린더의 다음 축제)
+d.info = d:CreateFontString(nil, "OVERLAY", "GameFontHighlight")
+d.info:SetPoint("RIGHT", -16, 0)
+d.info:SetJustifyH("LEFT")
+d.info:SetSpacing(4)
+d.info:Hide()
+
 -- 아래쪽
 d.footer = d:CreateFontString(nil, "OVERLAY", "GameFontDisableSmall")
 d.footer:SetPoint("BOTTOMLEFT", 16, 16)
@@ -522,6 +533,22 @@ Refresh = function()
 		else
 			c:Hide()
 		end
+	end
+
+	local lines
+	if canSet and a.info then
+		local ok, res = pcall(a.info)
+		if ok and type(res) == "table" and #res > 0 then lines = res end
+	end
+	if lines then
+		local n = math.min(#a.options, #checks)
+		d.info:ClearAllPoints()
+		d.info:SetPoint("TOPLEFT", d.quick, "BOTTOMLEFT", 0, -(6 + n * 28 + 12))
+		d.info:SetPoint("RIGHT", -16, 0)
+		d.info:SetText(table.concat(lines, "\n"))
+		d.info:Show()
+	else
+		d.info:Hide()
 	end
 end
 
