@@ -223,6 +223,22 @@ SlashCmdList.FESTACALENDAR = function(msg)
 		ns.Print(ns.db.minimapHide and L.MSG_MM_OFF or L.MSG_MM_ON)
 	elseif msg == "errors" or msg == "error" or msg == "오류" then
 		ns.ShowErrorLog()
+	elseif msg == "info" or msg == "정보" then
+		-- 문제를 살필 때 쓰는 정보: 축제 날짜를 어디서 가져왔는지, 무엇을 읽었는지 (조용히 설정과 상관없이 보여 준다)
+		local Cal = ns.Cal
+		local p = "|cffffd100[Festa Calendar]|r "
+		local raw = "?"
+		if C_Calendar and C_Calendar.GetNumDayEvents then
+			local t = Cal.Now and date("*t", Cal.Now()) or date("*t")
+			local ok, n = pcall(C_Calendar.GetNumDayEvents, 0, t.day)
+			raw = ok and tostring(n) or "error"
+		end
+		print(p .. "source: " .. tostring(Cal.source) .. "  |  events: " .. #Cal.events .. "  |  calendar today: " .. raw)
+		for i, e in ipairs(Cal.events) do
+			if i > 8 then break end
+			print(("  %d. %s  [id %s, %s]  %s ~ %s"):format(i, tostring(Cal.Name(e)), tostring(e.eventID or "-"), tostring(e.theme or "no theme"),
+				date("%Y-%m-%d %H:%M", e.start), date("%Y-%m-%d %H:%M", e.finish)))
+		end
 	elseif msg == "test" then
 		-- 새해 불꽃 미리 보기 (겨울맞이 축제 기간에만)
 		if ns.ThemeEnabled("winter") then ns.Themes.winter.Fireworks() end

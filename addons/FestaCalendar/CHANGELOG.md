@@ -14,6 +14,7 @@ Each version lists English first, then Korean. 버전마다 영어를 먼저, �
 - Christmas and New Year countdown during the winter festival
 - Small settings window (`/fs`), minimap button, and the shared hyveo error log (`/fs errors`)
 - 10 languages: English, 한국어, Deutsch, Español (América Latina), Español (España), Français, Português, Русский, 简体中文, 繁體中文. It follows the language picked in hyveo Addon Center, or pick one in its own settings
+- `/fs info` prints where the festival dates came from (game calendar, saved copy, or built-in table) and what was read
 
 **한국어**
 
@@ -25,3 +26,4 @@ Each version lists English first, then Korean. 버전마다 영어를 먼저, �
 - 겨울맞이 축제 기간에는 크리스마스와 새해까지 카운트다운도 보여 줘요
 - 작은 설정 창(`/fs`), 미니맵 버튼, hyveo 공용 오류 기록(`/fs errors`)
 - 10개 언어: English, 한국어, Deutsch, Español (América Latina), Español (España), Français, Português, Русский, 简体中文, 繁體中文. hyveo 애드온 센터에서 고른 언어를 따르고, 자체 설정에서도 고를 수 있어요
+- `/fs info`를 치면 축제 날짜를 어디서 가져왔는지(게임 달력, 저장된 값, 내장 날짜표)와 읽은 축제 목록이 채팅창에 나와요

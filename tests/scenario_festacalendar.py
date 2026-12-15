@@ -111,6 +111,7 @@ SlashCmdList.FESTACALENDAR("lock")
 SlashCmdList.FESTACALENDAR("minimap") print("minimap ->", tostring(FestaCalendarDB.minimapHide)) SlashCmdList.FESTACALENDAR("minimap")
 FestaCalendarDB.muteChat=true local n2=#printed SlashCmdList.FESTACALENDAR("lock") SlashCmdList.FESTACALENDAR("lock") print("muted prints:", #printed-n2) FestaCalendarDB.muteChat=false
 SlashCmdList.FESTACALENDAR("help") print(printed[#printed])
+local n3=#printed SlashCmdList.FESTACALENDAR("info") for i=n3+1,#printed do print("info>", printed[i]) end
 -- 6) 저장값으로 시작 (달력 못 읽음) — 새 접속 흉내
 print("cache kept:", #FestaCalendarDB.cache.events)
 """)

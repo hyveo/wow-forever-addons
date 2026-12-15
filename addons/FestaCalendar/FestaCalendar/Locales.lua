@@ -51,7 +51,7 @@ S.enUS = {
 	MSG_RESET      = "Line position reset.",
 	MSG_MM_ON      = "Minimap button shown.",
 	MSG_MM_OFF     = "Minimap button hidden. Type /fs minimap to bring it back.",
-	MSG_HELP       = "/fs — settings  |  /fs lock — lock  |  /fs reset — reset position  |  /fs minimap — minimap button  |  /fs errors — error log",
+	MSG_HELP       = "/fs — settings  |  /fs lock — lock  |  /fs reset — reset position  |  /fs minimap — minimap button  |  /fs errors — error log  |  /fs info",
 }
 
 S.koKR = {
@@ -98,7 +98,7 @@ S.koKR = {
 	MSG_RESET      = "한 줄 위치를 처음으로 돌렸어요.",
 	MSG_MM_ON      = "미니맵 버튼을 보여요.",
 	MSG_MM_OFF     = "미니맵 버튼을 숨겼어요. /fs minimap 으로 다시 보여요.",
-	MSG_HELP       = "/fs — 설정  |  /fs lock — 잠금  |  /fs reset — 위치 초기화  |  /fs minimap — 미니맵 버튼  |  /fs errors — 오류 기록",
+	MSG_HELP       = "/fs — 설정  |  /fs lock — 잠금  |  /fs reset — 위치 초기화  |  /fs minimap — 미니맵 버튼  |  /fs errors — 오류 기록  |  /fs info",
 }
 
 S.deDE = {
@@ -144,7 +144,7 @@ S.deDE = {
 	MSG_RESET      = "Position der Zeile zurückgesetzt.",
 	MSG_MM_ON      = "Minikartenschaltfläche wird angezeigt.",
 	MSG_MM_OFF     = "Minikartenschaltfläche ausgeblendet. Mit /fs minimap wieder anzeigen.",
-	MSG_HELP       = "/fs — Einstellungen  |  /fs lock — sperren  |  /fs reset — Position zurücksetzen  |  /fs minimap — Minikartenschaltfläche  |  /fs errors — Fehlerprotokoll",
+	MSG_HELP       = "/fs — Einstellungen  |  /fs lock — sperren  |  /fs reset — Position zurücksetzen  |  /fs minimap — Minikartenschaltfläche  |  /fs errors — Fehlerprotokoll  |  /fs info",
 }
 
 S.frFR = {
@@ -190,7 +190,7 @@ S.frFR = {
 	MSG_RESET      = "Position de la ligne réinitialisée.",
 	MSG_MM_ON      = "Bouton de la minicarte affiché.",
 	MSG_MM_OFF     = "Bouton de la minicarte masqué. Tapez /fs minimap pour le réafficher.",
-	MSG_HELP       = "/fs — options  |  /fs lock — verrouiller  |  /fs reset — réinitialiser la position  |  /fs minimap — bouton de la minicarte  |  /fs errors — journal d'erreurs",
+	MSG_HELP       = "/fs — options  |  /fs lock — verrouiller  |  /fs reset — réinitialiser la position  |  /fs minimap — bouton de la minicarte  |  /fs errors — journal d'erreurs  |  /fs info",
 }
 
 S.esES = {
@@ -236,7 +236,7 @@ S.esES = {
 	MSG_RESET      = "Posición de la línea restablecida.",
 	MSG_MM_ON      = "Botón del minimapa visible.",
 	MSG_MM_OFF     = "Botón del minimapa oculto. Escribe /fs minimap para volver a mostrarlo.",
-	MSG_HELP       = "/fs — opciones  |  /fs lock — bloquear  |  /fs reset — restablecer posición  |  /fs minimap — botón del minimapa  |  /fs errors — registro de errores",
+	MSG_HELP       = "/fs — opciones  |  /fs lock — bloquear  |  /fs reset — restablecer posición  |  /fs minimap — botón del minimapa  |  /fs errors — registro de errores  |  /fs info",
 }
 
 S.esMX = {
@@ -286,7 +286,7 @@ S.ptBR = {
 	MSG_RESET      = "Posição da linha redefinida.",
 	MSG_MM_ON      = "Botão do minimapa visível.",
 	MSG_MM_OFF     = "Botão do minimapa oculto. Digite /fs minimap para mostrar de novo.",
-	MSG_HELP       = "/fs — opções  |  /fs lock — travar  |  /fs reset — redefinir posição  |  /fs minimap — botão do minimapa  |  /fs errors — registro de erros",
+	MSG_HELP       = "/fs — opções  |  /fs lock — travar  |  /fs reset — redefinir posição  |  /fs minimap — botão do minimapa  |  /fs errors — registro de erros  |  /fs info",
 }
 
 S.ruRU = {
@@ -332,7 +332,7 @@ S.ruRU = {
 	MSG_RESET      = "Положение строки сброшено.",
 	MSG_MM_ON      = "Кнопка у миникарты показана.",
 	MSG_MM_OFF     = "Кнопка у миникарты скрыта. Введите /fs minimap, чтобы вернуть.",
-	MSG_HELP       = "/fs — настройки  |  /fs lock — закрепить  |  /fs reset — сбросить положение  |  /fs minimap — кнопка у миникарты  |  /fs errors — журнал ошибок",
+	MSG_HELP       = "/fs — настройки  |  /fs lock — закрепить  |  /fs reset — сбросить положение  |  /fs minimap — кнопка у миникарты  |  /fs errors — журнал ошибок  |  /fs info",
 }
 
 S.zhCN = {
@@ -379,7 +379,7 @@ S.zhCN = {
 	MSG_RESET      = "位置已重置。",
 	MSG_MM_ON      = "已显示小地图按钮。",
 	MSG_MM_OFF     = "已隐藏小地图按钮。输入 /fs minimap 重新显示。",
-	MSG_HELP       = "/fs — 设置  |  /fs lock — 锁定  |  /fs reset — 重置位置  |  /fs minimap — 小地图按钮  |  /fs errors — 错误记录",
+	MSG_HELP       = "/fs — 设置  |  /fs lock — 锁定  |  /fs reset — 重置位置  |  /fs minimap — 小地图按钮  |  /fs errors — 错误记录  |  /fs info",
 }
 
 S.zhTW = {
@@ -426,7 +426,7 @@ S.zhTW = {
 	MSG_RESET      = "位置已重設。",
 	MSG_MM_ON      = "已顯示小地圖按鈕。",
 	MSG_MM_OFF     = "已隱藏小地圖按鈕。輸入 /fs minimap 重新顯示。",
-	MSG_HELP       = "/fs — 設定  |  /fs lock — 鎖定  |  /fs reset — 重設位置  |  /fs minimap — 小地圖按鈕  |  /fs errors — 錯誤記錄",
+	MSG_HELP       = "/fs — 設定  |  /fs lock — 鎖定  |  /fs reset — 重設位置  |  /fs minimap — 小地圖按鈕  |  /fs errors — 錯誤記錄  |  /fs info",
 }
 
 -- 설정 창의 언어 고르기에 쓰는 순서와 이름 (10개 언어)

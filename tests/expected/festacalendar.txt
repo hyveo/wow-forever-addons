@@ -31,6 +31,12 @@ lock -> false |cffffd100[Festa Calendar]|r 한 줄 잠금을 풀었어요. 끌�
 minimap -> true
 |cffffd100[Festa Calendar]|r 미니맵 버튼을 보여요.
 muted prints: 0
-|cffffd100[Festa Calendar]|r /fs — 설정  |  /fs lock — 잠금  |  /fs reset — 위치 초기화  |  /fs minimap — 미니맵 버튼  |  /fs errors — 오류 기록
-|cffffd100[Festa Calendar]|r /fs — 설정  |  /fs lock — 잠금  |  /fs reset — 위치 초기화  |  /fs minimap — 미니맵 버튼  |  /fs errors — 오류 기록
+|cffffd100[Festa Calendar]|r /fs — 설정  |  /fs lock — 잠금  |  /fs reset — 위치 초기화  |  /fs minimap — 미니맵 버튼  |  /fs errors — 오류 기록  |  /fs info
+|cffffd100[Festa Calendar]|r /fs — 설정  |  /fs lock — 잠금  |  /fs reset — 위치 초기화  |  /fs minimap — 미니맵 버튼  |  /fs errors — 오류 기록  |  /fs info
+|cffffd100[Festa Calendar]|r source: calendar  |  events: 2  |  calendar today: 1
+  1. 겨울맞이 축제  [id 9999, winter]  2026-12-15 06:00 ~ 2027-01-02 06:00
+  2. 달의 축제  [id 7, no theme]  2027-01-20 06:00 ~ 2027-01-27 06:00
+info> |cffffd100[Festa Calendar]|r source: calendar  |  events: 2  |  calendar today: 1
+info>   1. 겨울맞이 축제  [id 9999, winter]  2026-12-15 06:00 ~ 2027-01-02 06:00
+info>   2. 달의 축제  [id 7, no theme]  2027-01-20 06:00 ~ 2027-01-27 06:00
 cache kept: 2
