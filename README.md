@@ -22,7 +22,7 @@ I'm sharing them in case they help you too. ✨
 | [LevelPace (레벨페이스)](addons/LevelPace) | Leveling helper: XP per hour and time to next level | [CurseForge](https://www.curseforge.com/wow/addons/levelpace) · [zip](../../releases) |
 | [CenterBar (센터바)](addons/CenterBar) | Up to 18 action buttons around your character | [CurseForge](https://www.curseforge.com/wow/addons/centerbar) · [zip](../../releases) |
 | [HyveoCenter (hyveo 애드온 센터)](addons/HyveoCenter) | Manage the addons above in one in-game window | [CurseForge](https://www.curseforge.com/wow/addons/hyveo-addon-center-hyveo) · [zip](../../releases) |
-| [Festa Calendar (페스타 캘린더)](addons/FestaCalendar) | Festival countdown from the in-game calendar, with light seasonal decorations | CurseForge (coming soon) · [zip](../../releases) |
+| [Festa Calendar (페스타 캘린더)](addons/FestaCalendar) | Festival countdown from the in-game calendar, with light seasonal decorations | Comes with hyveo Addon Center (1.2.0 and later) |
 
 All three are **available on CurseForge.** Screenshots and details are also at [hyveo.github.io/addons](https://hyveo.github.io/addons/).
 
@@ -149,7 +149,7 @@ World of Warcraft: Forever(와우 포에버)에서 쓰는 애드온 모음입니
 | [레벨페이스 (LevelPace)](addons/LevelPace) | 시간당 경험치와 레벨업까지 남은 시간을 보여주는 레벨링 도우미 | [CurseForge](https://www.curseforge.com/wow/addons/levelpace) · [zip](../../releases) |
 | [센터바 (CenterBar)](addons/CenterBar) | 캐릭터 양옆에 액션 버튼을 최대 18개 배치 | [CurseForge](https://www.curseforge.com/wow/addons/centerbar) · [zip](../../releases) |
 | [hyveo 애드온 센터 (HyveoCenter)](addons/HyveoCenter) | 위 애드온들을 게임 안에서 한 창으로 켜고 끄고 설정 | [CurseForge](https://www.curseforge.com/wow/addons/hyveo-addon-center-hyveo) · [zip](../../releases) |
-| [페스타 캘린더 (Festa Calendar)](addons/FestaCalendar) | 게임 달력의 축제까지 D-day를 알려 주고, 축제 기간에는 화면을 살짝 꾸며요 | CurseForge (준비 중) · [zip](../../releases) |
+| [페스타 캘린더 (Festa Calendar)](addons/FestaCalendar) | 게임 달력의 축제까지 D-day를 알려 주고, 축제 기간에는 화면을 살짝 꾸며요 | hyveo 애드온 센터(1.2.0부터)에 함께 들어 있어요 |
 
 세 애드온 모두 **CurseForge에서 받을 수 있어요.** 애드온 소개와 예시 화면은 [hyveo.github.io/addons](https://hyveo.github.io/addons/)에도 있습니다.
 

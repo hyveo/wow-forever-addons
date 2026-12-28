@@ -19,6 +19,20 @@ for dir in "$SRC"/*/; do
   find "$STAGE/$name" -name '*.toc' -exec sed -i.bak "s/@project-version@/$VERSION/g" {} \; -exec rm -f {}.bak \;
   found=1
 done
+# 함께 담는 애드온: addons/<애드온>/bundle.txt 에 한 줄에 하나씩 적는다 (버전은 그 애드온 CHANGELOG 맨 위 번호)
+if [ -f "$SRC/bundle.txt" ]; then
+  while read -r extra; do
+    [ -n "$extra" ] || continue
+    EV="$(grep -m1 -oE '^## [0-9]+(\.[0-9]+)*' "$ROOT/addons/$extra/CHANGELOG.md" | cut -d' ' -f2)"
+    [ -n "$EV" ] || { echo "addons/$extra 의 버전을 CHANGELOG에서 찾지 못했습니다" >&2; exit 1; }
+    for dir in "$ROOT/addons/$extra"/*/; do
+      name="$(basename "$dir")"
+      ls "$dir"*.toc >/dev/null 2>&1 || continue
+      cp -R "$dir" "$STAGE/$name"
+      find "$STAGE/$name" -name '*.toc' -exec sed -i.bak "s/@project-version@/$EV/g" {} \; -exec rm -f {}.bak \;
+    done
+  done < "$SRC/bundle.txt"
+fi
 [ "$found" = 1 ] || { echo "addons/$ADDON 안에 .toc가 있는 폴더가 없습니다" >&2; exit 1; }
 
 mkdir -p "$ROOT/dist"

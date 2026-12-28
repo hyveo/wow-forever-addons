@@ -9,9 +9,11 @@ Festa Calendar reads the in-game calendar of WoW Forever, shows a one-line count
 
 ## 받는 곳
 
-- **CurseForge:** 준비 중이에요. 등록되면 여기에 주소를 적을게요.
-- **zip:** [Releases](../../../../releases)에서 `FestaCalendar-버전.zip`을 받아 `Interface\AddOns\`에 넣어요.
-- **베타 (새 기능 먼저 써 보기):** 새 버전은 베타로 먼저 올라오고, 게임에서 확인이 끝나면 정식으로 바뀌어요.
+페스타 캘린더는 **hyveo 애드온 센터에 함께 들어 있어요** (애드온 센터 1.2.0부터). 애드온 센터를 설치하면 `FestaCalendar` 폴더가 같이 설치돼요.
+
+- **CurseForge:** <https://www.curseforge.com/wow/addons/hyveo-addon-center-hyveo>
+- **zip:** [Releases](../../../../releases)에서 `HyveoCenter-버전.zip`을 받아 안에 든 폴더 두 개(`HyveoCenter`, `FestaCalendar`)를 `Interface\AddOns\`에 넣어요.
+- **끄고 싶으면:** 애드온 센터(`/hv`)에서 페스타 캘린더를 골라 [끄기]를 누르거나, 설정(`/fs`)에서 꾸미기만 꺼도 돼요.
 
 ## 기능
 
