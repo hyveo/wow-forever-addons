@@ -2,18 +2,20 @@
 
 Each version lists English first, then Korean. 버전마다 영어를 먼저, 한국어를 그다음에 적습니다.
 
-## 1.2.0 — 테스트 중
+## 1.2.0 — 2026-12-28
 
 **English**
 
-- Festa Calendar is now in the addon list: open its settings, and switch its D-day line and winter decorations on or off
+- **Festa Calendar now comes with Addon Center.** It reads the in-game calendar, shows a one-line countdown to the next festival, and adds light decorations during the Feast of Winter Veil (lights, a small tree, snow while resting, New Year fireworks). Installing Addon Center also installs the `FestaCalendar` folder
+- Festa Calendar is in the addon list: open its settings (`/fs`), switch its D-day line and winter decorations on or off, or turn the whole addon off
 - Type `/hv fs` to open Festa Calendar
 - The shared error log now also covers Festa Calendar
 - Pick Festa Calendar in the list to see the next festival and its D-day right in the Addon Center window
 
 **한국어**
 
-- 애드온 목록에 페스타 캘린더가 생겼어요: 설정 열기, D-day 한 줄과 겨울 소품 켜고 끄기
+- **페스타 캘린더가 애드온 센터에 함께 들어 있어요.** 게임 달력을 읽어 다음 축제까지 D-day를 한 줄로 보여 주고, 겨울맞이 축제 기간에는 화면을 살짝 꾸며요 (조명, 작은 트리, 휴식 중 눈, 새해 불꽃). 애드온 센터를 설치하면 `FestaCalendar` 폴더도 같이 설치돼요
+- 애드온 목록에 페스타 캘린더가 생겼어요: 설정 열기(`/fs`), D-day 한 줄과 겨울 소품 켜고 끄기, 애드온 통째로 끄기
 - `/hv fs`로 페스타 캘린더를 열 수 있어요
 - 오류 기록이 페스타 캘린더의 오류도 함께 모아요
 - 목록에서 페스타 캘린더를 고르면 다음 축제와 D-day를 애드온 센터 창에서 바로 볼 수 있어요

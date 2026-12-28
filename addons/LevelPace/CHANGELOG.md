@@ -2,7 +2,7 @@
 
 Each version lists English first, then Korean. 버전마다 영어를 먼저, 한국어를 그다음에 적습니다.
 
-## 1.2.1 — 테스트 중
+## 1.2.1 — 2026-12-28
 
 **English**
 
